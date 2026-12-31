@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year, Bebey</title>
+<style>
+:root{--pink:#f6cbd8;--rose:#b85e7d;--cream:#fffaf7;--ink:#674653}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--ink);
+background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),linear-gradient(145deg,#fff4f6,#f8dce5 55%,#fff8f1);
+display:grid;place-items:center;padding:24px;overflow-x:hidden}
+.wrap{width:min(100%,620px);text-align:center}
+.kicker{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:#a66b7f}
+h1{font-weight:normal;font-size:clamp(34px,8vw,54px);margin:12px 0 8px}
+.sub{font-style:italic;color:#9c7180;margin-bottom:26px}
+.envelope{position:relative;margin:0 auto 20px;width:min(330px,85vw);height:205px;background:#e9aebe;border-radius:8px;box-shadow:0 18px 40px #a65b762b;cursor:pointer;display:grid;place-items:center;transition:transform .3s}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#d88fa6 50%) left/50% 100% no-repeat,linear-gradient(215deg,transparent 49%,#d88fa6 50%) right/50% 100% no-repeat;clip-path:polygon(0 0,100% 0,50% 65%)}
+.seal{z-index:1;width:54px;height:54px;border-radius:50%;background:#fff4f5;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 12px #9a4e6733}
+.envelope:hover{transform:translateY(-4px)}
+.hint{font:12px Arial,sans-serif;color:#986d7c;margin-bottom:25px}
+.letter{display:none;text-align:left;background:#fffdfb;border:1px solid #f0d9df;border-radius:16px;padding:clamp(22px,6vw,38px);box-shadow:0 16px 45px #a65b761c;line-height:1.85;animation:rise .7s ease}
+.letter.show{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.letter h2{text-align:center;font-weight:normal;font-size:28px;margin:0 0 20px;color:#a65372}
+.letter p{margin:0 0 15px}
+.sign{text-align:right;font-style:italic;margin-top:25px}
+.music{display:inline-block;margin:22px 0 0;padding:12px 20px;border-radius:30px;background:#b85e7d;color:white;text-decoration:none;font:13px Arial,sans-serif;box-shadow:0 7px 18px #b85e7d33}
+.music:hover{background:#9f4c69}
+.foot{font:11px Arial,sans-serif;color:#a77e8b;margin-top:24px}
+.heart{position:fixed;color:#d88fa6;opacity:.5;animation:float 8s linear infinite;pointer-events:none}
+@keyframes float{from{transform:translateY(105vh) rotate(0);opacity:0}15%{opacity:.5}to{transform:translateY(-10vh) rotate(35deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">a new chapter</div>
+  <h1>Happy New Year, Bebey</h1>
+  <div class="sub">A fresh start, with you by my side.</div>
+  <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka surat">
+    <div class="seal">♡</div>
+  </div>
+  <div class="hint" id="hint">sentuh amplopnya untuk membuka surat</div>
+  <article class="letter" id="letter">
+    <h2>Untuk Bebey</h2>
+    <p>Happy New Year 2027, bebey! Nggak kerasa ya, sekarang kita udah masuk tahun yang baru. Aku seneng banget bisa kenal kamu dan punya banyak cerita bareng kamu. Makasih udah jadi bagian dari hari-hariku, termasuk di hari-hari yang biasa aja tapi jadi terasa lebih seru karena ada kamu.</p>
+    <p>Aku tahu kita nggak bakal selalu sepemikiran atau punya hari yang lancar terus. Kadang mungkin ada salah paham, beda pendapat, atau lagi sama-sama capek. Tapi semoga kita nggak gampang nyerah ya, bebey. Kalau ada apa-apa, kita omongin baik-baik dan belajar ngerti satu sama lain.</p>
+    <p>Di tahun ini, aku berharap kamu selalu sehat, bahagia, dan semua urusanmu dimudahkan. Semoga hal-hal yang lagi kamu usahain bisa berjalan lancar dan keinginan kamu satu per satu bisa tercapai. Aku bakal selalu dukung hal-hal baik yang kamu kejar.</p>
+    <p>Makasih juga buat semua perhatian dan hal kecil yang mungkin kelihatannya sederhana, tapi berarti buat aku. Maaf kalau selama ini aku masih suka salah ngomong atau ada sikapku yang bikin kamu nggak nyaman. Aku juga masih belajar, dan aku pengin jadi lebih baik buat diri sendiri dan buat hubungan kita.</p>
+    <p>Semoga tahun ini kita punya lebih banyak cerita seru, ketawa bareng, dan kenangan yang bisa kita inget nanti. Nggak perlu semuanya sempurna, yang penting kita sama-sama mau jalanin dan saling jaga.</p>
+    <p>Happy New Year sekali lagi, bebey. Seneng rasanya bisa mulai tahun yang baru dengan kamu. Semoga banyak hal baik datang ke kamu dan ke kita. ♡</p>
+    <div class="sign">With love,<br>your person ♡</div>
+    <div style="text-align:center">
+      <a class="music" href="https://www.youtube.com/watch?v=xReT7IrqOGk" target="_blank" rel="noopener">♫ Play “Hanya Untukmu” — Ten 2 Five</a>
+    </div>
+  </article>
+  <div class="foot">01.01.2027</div>
+</div>
+<script>
+const env=document.getElementById('envelope'), letter=document.getElementById('letter'), hint=document.getElementById('hint');
+function openLetter(){letter.classList.add('show');hint.textContent='a little message, just for you ♡';env.style.display='none';}
+env.addEventListener('click',openLetter);
+env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+
+</script>
+</body>
+</html>
